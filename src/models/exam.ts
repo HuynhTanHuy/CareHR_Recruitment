@@ -44,6 +44,12 @@ export interface RecruitmentExamCandidateSession {
   roundName: string
   batchName?: string | null
   candidateFullName: string
+  trackingCode: string
+  dutyTitle?: string | null
+  jobPositionName?: string | null
+  selectionLocation?: string | null
+  formCode?: string | null
+  absenceConfirmed: boolean
   examAccessCode: string
   positionTitle: string
   paperCode?: string | null

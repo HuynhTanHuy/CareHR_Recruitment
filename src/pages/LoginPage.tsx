@@ -52,11 +52,7 @@ export function LoginPage() {
                   },
                 )
                 setExamToken(result.accessToken)
-                if (result.session.submitted || result.session.attemptId) {
-                  await navigate({ to: '/take' })
-                } else {
-                  await navigate({ to: '/lobby' })
-                }
+                await navigate({ to: '/lobby' })
               } catch (error) {
                 const err = error instanceof ExamApiError ? error : null
                 setErrorText(err?.message || 'Không thể đăng nhập.')
